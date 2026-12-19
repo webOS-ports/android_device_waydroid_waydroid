@@ -193,7 +193,7 @@ PRODUCT_PACKAGES += \
 
 # Lights
 PRODUCT_PACKAGES += \
-    android.hardware.light@2.0-service.waydroid
+    android.hardware.light-service.waydroid
 
 # Media
 PRODUCT_COPY_FILES += \
@@ -245,9 +245,7 @@ endif
 
 # Memtrack
 PRODUCT_PACKAGES += \
-    android.hardware.memtrack@1.0-impl \
-    android.hardware.memtrack@1.0-service \
-    memtrack.waydroid
+    android.hardware.memtrack-service.example
 
 # WiFi
 PRODUCT_PACKAGES += \
