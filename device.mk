@@ -75,8 +75,16 @@ PRODUCT_PACKAGES += \
 # Camera
 USE_CAMERA_V4L2_HAL := true
 
+# The HIDL external camera service only exists as a 32-bit binary
+ifneq ($(filter %_only,$(TARGET_PRODUCT)),)
 PRODUCT_PACKAGES += \
-    android.hardware.camera.provider@2.7-external-service \
+    android.hardware.camera.provider-V1-external-service
+else
+PRODUCT_PACKAGES += \
+    android.hardware.camera.provider@2.7-external-service
+endif
+
+PRODUCT_PACKAGES += \
     camera.v4l2
 
 PRODUCT_COPY_FILES += \
