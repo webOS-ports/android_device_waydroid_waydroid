@@ -35,6 +35,8 @@ TARGET_NO_BOOTLOADER := true
 
 # Display
 TARGET_USES_HWC2 := true
+# gralloc.default and old Halium vendors only have mapper 2.x/3.x
+$(call soong_config_set_bool,libui,legacy_gralloc,true)
 ifneq ($(TARGET_USE_MESA),false)
 BOARD_MESA3D_USES_MESON_BUILD := true
 BOARD_MESA3D_MESON_ARGS := -Dallow-kcmp=enabled -Dmesa-clc=system -Dprecomp-compiler=system
