@@ -143,8 +143,7 @@ PRODUCT_PACKAGES += \
 else
 PRODUCT_PACKAGES += \
     vulkan.freedreno \
-    vulkan.broadcom \
-    vulkan.panfrost
+    vulkan.broadcom
 endif
 
 PRODUCT_COPY_FILES += \

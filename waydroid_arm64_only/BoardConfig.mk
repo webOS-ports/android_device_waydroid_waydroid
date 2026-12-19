@@ -32,8 +32,9 @@ TARGET_2ND_CPU_VARIANT :=
 AUDIOSERVER_MULTILIB := first
 
 ifneq ($(TARGET_USE_MESA),false)
-BOARD_MESA3D_GALLIUM_DRIVERS += asahi freedreno v3d vc4 etnaviv nouveau tegra panfrost lima
-BOARD_MESA3D_VULKAN_DRIVERS += asahi broadcom freedreno panfrost
+# panfrost left out: prebuilts/mesa-tools' panfrost_compile predates Mali arch 14
+BOARD_MESA3D_GALLIUM_DRIVERS += asahi freedreno v3d vc4 etnaviv nouveau tegra lima
+BOARD_MESA3D_VULKAN_DRIVERS += asahi broadcom freedreno
 BOARD_MESA3D_GALLIUM_VA := disabled
 BOARD_MESA3D_VIDEO_CODECS := all
 endif
