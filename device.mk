@@ -129,6 +129,8 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator@4.0-service.minigbm_gbm_mesa \
     android.hardware.graphics.mapper@4.0-impl.minigbm \
     libion.vendor \
+    libhidltransport.vendor \
+    libhwbinder.vendor \
     android.hardware.graphics.mapper@4.0-impl.minigbm_gbm_mesa \
     gralloc.minigbm \
     gralloc.minigbm_gbm_mesa
