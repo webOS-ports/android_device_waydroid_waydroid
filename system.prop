@@ -40,6 +40,8 @@ ro.lmk.kill_heaviest_task=true
 ro.lmk.kill_timeout_ms=100
 ro.lmk.use_minfree_levels=true
 ro.lmk.use_new_strategy=true
+# The host's in-kernel lowmemorykiller rarely fires with zram; lmkd polls without PSI
+ro.lmk.use_inkernel_interface=false
 
 # Material 3 Expressive
 is_expressive_design_enabled=true
